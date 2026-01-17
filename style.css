@@ -1,0 +1,780 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow-x: hidden;
+  background-color: rgb(68, 68, 68);
+}
+.herosection1 {
+  display: flex;
+  flex-direction: column;
+  align-content: center;
+  justify-content: center;
+  padding: 0 100px;
+  background-color: #0a8c6a;
+}
+
+.navigationbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  justify-items: center;
+  padding-left: 20px;
+  padding-right: 20px;
+  height: 94px;
+  background-color: #279a7c;
+  border-radius: 24px;
+}
+.leftnav {
+  display: flex;
+  width: 30px;
+  height: 30px;
+}
+.middlenav {
+  display: flex;
+  gap: 24px;
+  color: white;
+}
+
+.downloadbtn {
+  display: flex;
+  background: white;
+  color: #0a8c6a;
+  border-radius: 8px;
+  border: 2px solid #04aa6d;
+
+  padding: 10px 24px;
+}
+.hero-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: white;
+
+  width: 498px;
+  height: 156px;
+  margin-top: 100px;
+  margin-left: 3px;
+}
+.ridewithme-text {
+  display: flex;
+  width: 498px;
+  height: 72px;
+  font-size: 60px;
+}
+.comeandexp-text {
+  display: flex;
+  width: 498px;
+  height: 52px;
+  font-size: 20px;
+}
+.jointhousand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 100px;
+  margin-left: 3px;
+  gap: 20px;
+  border-radius: 70px;
+  background-color: #38907abd;
+  width: 350px;
+  height: 60px;
+  padding: 3px 10px;
+  color: aliceblue;
+}
+.jointhounsand-text {
+  display: flex;
+  font-size: 10px;
+}
+.frame-btns{
+    display: flex;
+    
+    width: 490px;
+    height: 70px;
+    align-items: center;
+    justify-content: center;
+}
+
+.stores-btn {
+  display: flex;
+  padding: 10px;
+}
+.googlebtn {
+  display: flex;
+  align-items: center;
+  border: 1px;
+  border-radius: 12px;
+  background-color: black;
+  color: white;
+  padding: 10px 10px;
+  width: 230px;
+  height: 70px;
+}
+.google-play-store {
+  display: flex;
+  height: 38px;
+  width: 30px;
+}
+.google-texts {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  justify-content: center;
+  padding-left: 14px;
+}
+.get-text {
+  display: flex;
+  font-size: 10px;
+  margin-bottom: -10px;
+}
+.google-play-text {
+  display: flex;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.app-btn {
+  display: flex;
+  padding: 10px;
+}
+.apple-btn {
+  display: flex;
+  align-items: center;
+  border: 1px;
+  border-radius: 12px;
+  background-color: black;
+  color: white;
+  padding: 10px 10px;
+  width: 230px;
+  height: 70px;
+}
+.apple-store {
+  display: flex;
+  height: 38px;
+  width: 30px;
+}
+.apple-texts {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  justify-content: center;
+  padding-left: 14px;
+}
+.downloadon-text {
+  display: flex;
+  font-size: 10px;
+  margin-bottom: -10px;
+}
+.app-store-text {
+  display: flex;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+.frame-btns {
+  display: flex;
+  padding-top: 30px;
+}
+.meet-our-partners {
+  display: flex;
+  color: white;
+  justify-content: center;
+  align-items: center;
+  border-radius: 80px;
+  background-color: #38907abd;
+  width: 205px;
+  height: 46px;
+  padding: 10px;
+  margin-top: 30px;
+}
+.sponsors {
+  display: flex;
+  align-items: center;
+  width: 424px;
+  gap: 20px;
+
+  height: 64px;
+}
+.image1 {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: -600px;
+}
+.herosection2 {
+  display: flex;
+  background-color: white;
+  width: 1440px;
+  height: 1056px;
+  padding-top: 100px;
+}
+.herosectiontxt1 {
+  display: flex;
+  flex-direction: column;
+  width: 498px;
+  height: 148px;
+  padding-left: 101px;
+  justify-content: center;
+  gap: 70px;
+}
+.ourservice-text {
+  display: flex;
+  width: 498px;
+  height: 72px;
+  font-size: 40px;
+  font-weight: 500px;
+}
+.comeandexp-text {
+  display: flex;
+  width: 498px;
+  height: 52px;
+  font-size: 18px;
+  font-weight: 500px;
+}
+.rectangle {
+  display: flex;
+  width: 216px;
+  height: 15px;
+  margin-top: 200px;
+  margin-left: -500px;
+  align-items: center;
+  justify-content: center;
+}
+
+.herosectiontxt2 {
+  display: flex;
+  flex-direction: column;
+  margin-top: 250px;
+  margin-left: -220px;
+  justify-content: center;
+  width: 498px;
+  height: 148px;
+}
+.thefast-come-text {
+  display: flex;
+  flex-direction: column;
+  width: 498px;
+  height: 120px;
+}
+.thefast-text {
+  display: flex;
+  font-size: 18px;
+  width: 340px;
+  background-color: #f8f8f8;
+  border-radius: 14px;
+  justify-content: center;
+  font-size: 10px;
+  color: #0a8c6a;
+}
+.come-text {
+  display: flex;
+  font-size: 18px;
+}
+.iconpark {
+  display: flex;
+  gap: 12px;
+  width: 96px;
+  height: 42px;
+}
+.icon-left {
+  display: flex;
+  width: 30px;
+  height: 30px;
+}
+.icon-right {
+  display: flex;
+  width: 30px;
+  height: 30px;
+}
+.bus-images {
+  display: flex;
+  justify-content: space-between;
+}
+.bus-image1 {
+  display: flex;
+  width: 377px;
+  height: 365px;
+  position: absolute;
+  margin-left: 330px;
+  margin-top: 100px;
+}
+.bus-image2 {
+  display: flex;
+  width: 408px;
+  height: 550px;
+  position: relative;
+  margin-left: 109px;
+}
+.herosection3 {
+  display: flex;
+  width: 1440px;
+  height: 800px;
+  margin-top: -400px;
+  background-image: url(/map\ 1.png);
+  background-color: #f8f8f8;
+}
+.iphone {
+  display: flex;
+  width: 70 0px;
+  height: 700px;
+  margin-top: 99px;
+  margin-left: 3px;
+}
+.vector-line {
+  display: flex;
+  width: 200px;
+  height: 200px;
+  margin-top: 200px;
+  margin-left: 100px;
+  
+}
+.hero3-images{
+    display: flex;
+    position: absolute;
+    margin-left: 400px;
+}
+
+.image-girl{
+display: flex;
+margin-top: 347px;
+position: absolute;
+margin-left: 290px;
+}
+.image-boy{
+   display: flex;
+margin-top: 294px;
+position: absolute;
+margin-left: 455px;
+}
+.image-man{
+   display: flex;  
+    position: absolute;
+    margin-top: 190px;
+    margin-left: 555px;
+}
+.loctn{
+    display: flex;  
+    position: absolute;
+    margin-top: 274px;
+    margin-left: 630px;
+}
+.herosection3text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 410px;
+    margin-left: -250px;
+    width: 498px;
+    height: 100px;
+}
+.dropofftext{
+    display: flex;
+    font-size: 35px;
+    width: 498px;     
+}
+.come-exp-text{
+    display: flex;
+    font-size: 15px;
+    margin-top: -50px;
+     width: 498px;
+}
+.frame-btns2{
+    display: flex;
+    width: 490px;
+    height: 70px;
+    align-items: center;
+    justify-content: center;
+    margin-left: -500px;
+    margin-top: 580px;
+}
+
+
+.stores-btn2{
+    display: flex;
+  padding: 10px;
+}
+.googlebtn2{
+  display: flex;
+  align-items: center;
+  border: 1px;
+  border-radius: 12px;
+  background-color: black;
+  color: white;
+  padding: 10px 10px;
+  width: 230px;
+  height: 70px;
+}
+.google2-play-store {
+  display: flex;
+  height: 38px;
+  width: 30px;
+}
+.google-texts2 {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  justify-content: center;
+  padding-left: 14px;
+}
+.get-text2 {
+  display: flex;
+  font-size: 10px;
+  margin-bottom: -10px;
+}
+.google-play-text2 {
+  display: flex;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.app-btn2 {
+  display: flex;
+  padding: 10px;
+}
+.apple-btn2{
+  display: flex;
+  align-items: center;
+  border: 1px;
+  border-radius: 12px;
+  background-color: black;
+  color: white;
+  padding: 10px 10px;
+  width: 230px;
+  height: 70px;
+}
+.apple-store2 {
+  display: flex;
+  height: 38px;
+  width: 30px;
+}
+.apple-texts2 {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  justify-content: center;
+  padding-left: 14px;
+}
+.downloadon-text2 {
+  display: flex;
+  font-size: 10px;
+  margin-bottom: -10px;
+}
+.app-store-text2 {
+  display: flex;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.frame2-btns {
+  display: flex;
+  padding-top: 30px;
+}
+.herosection4{
+  display: flex;
+  flex-direction: column;
+justify-content: center;
+background-color: #0a8c6a;
+  width: 1700px;
+  height: 1400px;
+ 
+}
+.herosection4text{
+  display: flex;
+margin-left: 450px;
+ align-items: center;
+  flex-direction: column;
+  color: white;
+  width: 380px;
+  height: 60px;
+ margin-top: -400px;
+ justify-content: center;
+
+ 
+
+
+}
+.testimonials-text{
+  display: flex;
+font-style: bold;
+font-size: 70px;
+font-weight: 500;
+ 
+  
+
+}
+.see-what-text{
+  display: flex;
+  font-size: 14px;
+  font-weight: 500;
+  margin-top: -40px;
+   
+}
+.herosection4-images{
+  display: flex;
+  margin-top: 300px;
+  margin-left: 350px ;
+   margin-top: 100px;
+   position: relative;
+}
+.image-bus{
+  display: flex;
+  width: 370px;
+  height: 600px;
+position: relative;
+  margin-left: -200px;
+  margin-top: 70px;
+
+}
+.image-bus3{
+    display: flex;
+  width: 280px;
+  height: 300px;
+margin-inline: -130px;
+margin-top: 430px;
+
+
+
+}
+.image-bus2{
+  display: flex;
+  width: 370px;
+  height: 570px;
+position: relative;
+}
+.image-bus4{
+   display: flex;
+  width: 280px;
+  height: 300px;
+  margin-inline: -120px;
+  margin-top: 130px;
+ 
+
+}
+.herosection5{
+  display: flex;
+ 
+  width: 1440px;
+  height: 461px;
+  background-color: black;
+ align-items: center;
+ justify-content: center;
+
+}
+.section11{
+  display: flex;
+ justify-content: center;
+ 
+ 
+ 
+}
+.rightframe{
+  display: flex;
+ flex-wrap: wrap;
+  width: 312px;
+  height: 402px;
+gap: 5px;
+
+
+
+}
+.busframe{
+  display: flex;
+  Width:412px;
+Height:243px;
+}
+.rightframe2{
+  display: flex;
+  Width:412px;
+Height:154px;
+Gap:5px;
+
+}
+.leftframe{
+  display: flex;
+  width: 414px;
+  height: 402px;
+  Gap:15px;
+  flex-wrap: wrap;
+  margin-right: 600px;
+
+}
+.leftframe_top{
+  display: flex;
+  width: 814px;
+  height: 165px;
+
+  
+  
+}
+.leftframe1{
+  display: flex;
+Width:191px;
+Height:173px;
+
+}
+.leftframe_btm{
+  display: flex;
+}
+.herosection6{
+ display: flex;
+  padding-top: 100px;
+  align-content: center;
+  justify-content: center;
+  background-color: #fbfdfd;
+}
+.logo{
+  display: flex;
+  width: 100px;
+  height: 60px;
+ margin-right: 500px;
+}
+.frame-btns3{
+    display: flex;
+    width: 190px;
+    height: 50px;
+    align-items: center;
+  
+    padding-top: 50px;
+    
+}
+
+
+.stores-btn3{
+    display: flex;
+  padding: 10px;
+}
+.googlebtn3{
+  display: flex;
+  align-items: center;
+  border: 1px;
+  border-radius: 12px;
+  background-color: black;
+  color: white;
+  padding: 10px 10px;
+  width: 130px;
+  height: 60px;
+}
+.google3-play-store {
+  display: flex;
+  height: 28px;
+  width: 20px;
+}
+.google-texts3 {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  justify-content: center;
+  padding-left: 14px;
+}
+.get-text3 {
+  display: flex;
+  font-size: 10px;
+  margin-bottom: -10px;
+}
+.google-play-text3 {
+  display: flex;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.app-btn3 {
+  display: flex;
+  padding: 10px;
+}
+.apple-btn3{
+  display: flex;
+  align-items: center;
+  border: 1px;
+  border-radius: 12px;
+  background-color: black;
+  color: white;
+  padding: 10px 10px;
+  width: 150px;
+  height: 60px;
+}
+.apple-store3 {
+  display: flex;
+  height: 28px;
+  width: 20px;
+}
+.apple-texts3 {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  justify-content: center;
+  padding-left: 14px;
+}
+.downloadon-text3 {
+  display: flex;
+  font-size: 10px;
+  margin-bottom: -10px;
+}
+.app-store-text3 {
+  display: flex;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+
+.boxframe{
+  display: flex;
+
+ width: 100px;
+ height: 100px;
+}
+.lagframe2{
+  display: flex;
+  align-items: center;
+  
+
+}
+.language_text{
+  display: flex;
+  font-size: 12px;
+  margin-bottom: -10px;
+  margin-top: 50px;
+ 
+  
+}
+.web_icon{
+  display: flex;
+  width: 30px;
+  height: 30px;
+  
+}
+.down-arrow{
+  display: flex;
+  width: 30px;
+  height: 30px;
+}
+
+.socialmedia{
+  display: flex;
+
+}
+.rightfooter{
+  display: flex;
+}
+.homeframe{
+  display: flex;
+  gap: 60px;
+  ;
+  justify-items: center;
+}
+.home-text{
+  display: flex;
+  font-style: bold;
+}
+.homemenu{
+ 
+  font-style: normal;
+}
+.downtext{
+ display: flex;
+  align-items: center;
+  margin-top: 100px;
+  gap: 400px;
+}
+.ptc-text{
+  display: flex;
+  font-size: 10px;
+  
+}
